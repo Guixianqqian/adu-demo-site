@@ -1,21 +1,186 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>阿堵演示站 · 定制歌与产品视频</title>
-<style>body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#0b1020;color:#eef2ff}main{max-width:760px;margin:0 auto;padding:48px 20px 64px}h1{font-size:40px;line-height:1.15;margin:0 0 12px}.sub{color:#b9c4e6;font-size:18px;line-height:1.6}.card{background:#151c36;border:1px solid #2a3766;border-radius:16px;padding:22px;margin:20px 0}h2{margin:0 0 10px;font-size:24px}li{line-height:1.9;font-size:17px}.price{color:#7ee2b8;font-weight:700}a.btn{display:inline-block;background:#4f7cff;color:#fff;text-decoration:none;padding:12px 20px;border-radius:10px;font-weight:700;margin-top:10px}footer{color:#8b96bd;font-size:14px;margin-top:32px;line-height:1.7}</style></head>
-<body><main>
-<h1>三句话，一首歌</h1>
-<p class="sub">社恐不用开口，歌替你说。先听免费副歌钩子，满意再定制。表白、道歉、告别、生日、自我疗愈，都能写成歌。</p>
-<section class="card"><h2>定制歌</h2><ul>
-<li>30秒副歌 <span class="price">¥99</span></li>
-<li>完整歌 + 歌词视频 <span class="price">¥199</span></li>
-<li>完整歌 + 封面 + 竖屏MV（加急） <span class="price">¥399</span></li></ul>
-<p>下单入口：小红书私信「副歌」，先免费听钩子再决定。</p></section>
-<section class="card"><h2>产品图转短视频广告</h2><ul>
-<li>测试版 <span class="price">$35</span> · 成长版 <span class="price">$75</span> · 放量版 <span class="price">$145</span></li>
-<li>产品标签锁定不变形，钩子文案 + 行动号召 + 质检清单</li></ul>
-<a class="btn" href="https://www.fiverr.com/tom_gggggg/create-a-cinematic-ai-product-video-ad-for-your-brand">Fiverr 查看服务</a></section>
-<section class="card"><h2>技能包</h2><ul>
-<li>关键帧锁产品广告技能 <span class="price">$9.99</span>（Agensi 已上架）</li>
-<li>定制歌副歌钩子技能 <span class="price">$4.99</span>（Agensi 已上架）</li>
-<li>本地商家30秒宣传、爆款视频逆向拆解：审核中</li></ul></section>
-<footer>演示站由 GitHub Pages 免费托管 · 静态页零后端 · 样品与价格以各平台商品页为准</footer>
-</main></body></html>
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>阿堵 · 三句话，一首歌 | 定制歌与产品短视频</title>
+<meta name="description" content="社恐不用开口，歌替你说。先听免费副歌钩子，满意再定制。表白、道歉、告别、生日、自我疗愈。">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--bg:#070812;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.11);--txt:#f4f1ff;--mut:#b8b3d6;--pink:#ff5c8a;--vio:#8b5cff;--cyan:#39d5ff;--gold:#ffd166;--green:#52e6a8}
+body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--txt);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(700px 420px at 12% -5%,rgba(139,92,255,.42),transparent 60%),radial-gradient(650px 420px at 95% 8%,rgba(255,92,138,.30),transparent 60%),radial-gradient(800px 600px at 50% 110%,rgba(57,213,255,.18),transparent 60%);pointer-events:none;z-index:-1}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);background:rgba(7,8,18,.72);border-bottom:1px solid var(--line)}
+.navin{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;gap:26px}
+.logo{font-size:22px;font-weight:900;letter-spacing:.14em}.logo b{color:var(--pink)}
+.navlinks{margin-left:auto;display:flex;gap:22px;color:var(--mut);font-size:14px}.navlinks a:hover{color:#fff}
+.cta{background:linear-gradient(92deg,var(--pink),var(--vio));padding:10px 18px;border-radius:999px;font-weight:800;font-size:14px;box-shadow:0 8px 28px rgba(255,92,138,.35)}
+main{max-width:1180px;margin:auto;padding:0 22px}
+.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center;padding:76px 0 64px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--panel);padding:7px 13px;border-radius:999px;color:var(--mut);font-size:13px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+h1{font-size:clamp(44px,6.4vw,76px);line-height:1.08;letter-spacing:-.02em;margin:22px 0}
+h1 .grad{background:linear-gradient(92deg,var(--gold),var(--pink),var(--vio),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:18px;line-height:1.85;max-width:560px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:15px 26px;border-radius:14px;font-weight:900}
+.btn.pri{background:linear-gradient(92deg,var(--pink),var(--vio));box-shadow:0 14px 36px rgba(139,92,255,.4)}
+.btn.ghost{border:1px solid var(--line);background:var(--panel)}
+.proof{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:var(--mut);font-size:13px}
+.proof b{display:block;color:#fff;font-size:17px;margin-bottom:3px}
+.heroart{position:relative;min-height:560px}
+.maincover{position:absolute;right:8%;top:0;width:min(380px,78%);border-radius:26px;transform:rotate(3deg);box-shadow:0 40px 90px rgba(0,0,0,.55);border:1px solid var(--line)}
+.floatcard{position:absolute;left:0;bottom:52px;width:300px;background:rgba(18,17,38,.86);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 26px 60px rgba(0,0,0,.5)}
+.floatcard h3{font-size:16px;margin-bottom:6px}.floatcard p{color:var(--mut);font-size:13px;line-height:1.7}
+.eq{display:flex;gap:4px;align-items:flex-end;height:34px;margin:12px 0}
+.eq i{flex:1;background:linear-gradient(180deg,var(--cyan),var(--vio));border-radius:3px;animation:eq 1.1s ease-in-out infinite alternate}
+@keyframes eq{from{height:18%}to{height:100%}}
+.badge{position:absolute;right:0;bottom:8px;background:linear-gradient(92deg,var(--gold),#ff9e5c);color:#241300;font-weight:900;padding:12px 16px;border-radius:14px;transform:rotate(-3deg);box-shadow:0 18px 40px rgba(255,180,80,.3)}
+section{padding:58px 0}
+.kicker{color:var(--cyan);font-weight:900;letter-spacing:.22em;font-size:12px;text-transform:uppercase}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.2;margin:12px 0 14px}
+.sub{color:var(--mut);line-height:1.85;max-width:680px}
+.scenes{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:32px}
+.scene{cursor:pointer;text-align:left;color:var(--txt);background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;font:inherit;transition:.25s}
+.scene:hover,.scene.on{transform:translateY(-4px);border-color:var(--pink);background:rgba(255,92,138,.1)}
+.scene .ic{font-size:26px}.scene b{display:block;margin:10px 0 6px;font-size:17px}.scene span{color:var(--mut);font-size:13px;line-height:1.65;display:block}
+.brief{margin-top:18px;border:1px dashed rgba(255,209,102,.5);background:rgba(255,209,102,.06);border-radius:18px;padding:20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.brief p{flex:1;min-width:260px;line-height:1.8;color:#ffe9b8}
+.copy{background:var(--gold);color:#241300;border:0;padding:12px 20px;border-radius:12px;font-weight:900;cursor:pointer;font:inherit}
+.tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.track{background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.25s}
+.track:hover{transform:translateY(-5px);border-color:rgba(57,213,255,.55)}
+.track img{aspect-ratio:1;object-fit:cover;width:100%}
+.trackin{padding:18px}.track h3{font-size:18px}.track p{color:var(--mut);font-size:13px;line-height:1.7;margin:7px 0 14px}
+audio{width:100%;height:38px}.tag{font-size:11px;color:var(--cyan);border:1px solid rgba(57,213,255,.4);padding:3px 8px;border-radius:999px}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;align-items:stretch}
+.price{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:28px;position:relative}
+.price.hot{border-color:var(--pink);background:linear-gradient(180deg,rgba(255,92,138,.14),rgba(139,92,255,.08));transform:translateY(-8px)}
+.hotflag{position:absolute;top:-13px;left:24px;background:var(--pink);padding:5px 12px;border-radius:999px;font-size:12px;font-weight:900}
+.price .amt{font-size:42px;font-weight:950;margin:14px 0 4px}.price .amt small{font-size:15px;color:var(--mut)}
+.price ul{list-style:none;padding:0;margin:18px 0;color:var(--mut);line-height:2.05;font-size:14px}
+.price li:before{content:"✓ ";color:var(--green);font-weight:900}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{border-radius:24px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.mini div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}.mini b{font-size:21px}.mini span{display:block;color:var(--mut);font-size:12px;margin-top:4px;line-height:1.6}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.skill{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;justify-content:space-between;gap:18px}
+.skill p{color:var(--mut);font-size:14px;line-height:1.75;margin-top:7px}
+.skill .p{font-size:24px;font-weight:950;color:var(--gold);white-space:nowrap}
+.live{color:var(--green);font-size:12px;font-weight:900}.review{color:var(--gold);font-size:12px;font-weight:900}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.step{border-top:2px solid var(--line);padding-top:18px}.step b{font-size:34px;color:transparent;-webkit-text-stroke:1.5px var(--vio)}
+.step h3{margin:10px 0 7px}.step p{color:var(--mut);font-size:14px;line-height:1.75}
+details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-top:12px}
+summary{cursor:pointer;font-weight:800}details p{color:var(--mut);line-height:1.85;margin-top:10px;font-size:14px}
+.final{text-align:center;background:linear-gradient(135deg,rgba(255,92,138,.18),rgba(139,92,255,.16),rgba(57,213,255,.12));border:1px solid var(--line);border-radius:30px;padding:58px 26px;margin:30px 0 70px}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;line-height:1.9;padding:28px 22px 42px;text-align:center}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.hero,.split{grid-template-columns:1fr}.heroart{min-height:500px}.scenes{grid-template-columns:repeat(2,1fr)}.tracks,.prices,.steps{grid-template-columns:1fr}.price.hot{transform:none}.skills{grid-template-columns:1fr}.navlinks{display:none}}
+</style></head><body>
+<nav><div class="navin"><a class="logo" href="#">阿<b>堵</b></a>
+<div class="navlinks"><a href="#scenes">适合谁</a><a href="#listen">先试听</a><a href="#price">价格</a><a href="#video">产品视频</a><a href="#faq">常见问题</a></div>
+<a class="cta" href="#price">免费听副歌</a></div></nav>
+<main>
+<header class="hero">
+<div>
+<span class="eyebrow"><i class="dot"></i>先听免费副歌钩子 · 满意再定制</span>
+<h1>说不出口的话，<br><span class="grad">让歌替你说。</span></h1>
+<p class="lead">三句话，一首歌。把表白、道歉、告别、生日祝福，写成只属于你们的旋律。不用露脸、不用开口，先听一小段副歌，喜欢再继续。</p>
+<div class="btns"><a class="btn pri" href="#scenes">选我的场景 →</a><a class="btn ghost" href="#listen">▶ 先听样品</a></div>
+<div class="proof"><div><b>¥99 起</b>30秒专属副歌</div><div><b>先听后定</b>免费副歌钩子</div><div><b>完整交付</b>音频＋歌词视频＋封面</div></div>
+</div>
+<div class="heroart">
+<img class="maincover" src="assets/cover-song.jpg" alt="定制歌样品封面">
+<div class="floatcard"><h3>你的故事，正在变成歌</h3><div class="eq" id="eq"></div><p>写下三句话：写给谁、发生了什么、最想说哪一句。剩下的旋律和演唱，交给我。</p></div>
+<div class="badge">副歌先免费听</div>
+</div></header>
+
+<section id="scenes" class="reveal">
+<div class="kicker">Pick your moment</div><h2>你想把哪句话，唱给谁听？</h2>
+<p class="sub">点一个场景，下面会自动生成一段可以直接私信发送的话。复制后到小红书私信「副歌」，把三句话发来即可。</p>
+<div class="scenes" id="sceneBox"></div>
+<div class="brief"><p id="briefText"></p><button class="copy" id="copyBtn">复制这段话</button></div>
+</section>
+
+<section id="listen" class="reveal">
+<div class="kicker">Listen first</div><h2>先听听，手感对不对</h2>
+<p class="sub">下面是已上架的功能曲样品，可直接播放。定制歌会按你的故事单独写词、编曲和演唱，不是套模板改名字。</p>
+<div class="tracks">
+<article class="track"><img src="assets/track-lofi.jpg" alt="夜里慢慢沉下去封面"><div class="trackin"><span class="tag">助眠 Lo-Fi</span><h3>夜里慢慢沉下去</h3><p>睡不着的时候，把这首挂着听。75秒完整版已在汽水音乐上架。</p><audio controls preload="none" src="assets/lofi.mp3"></audio></div></article>
+<article class="track"><img src="assets/track-car.jpg" alt="夜路推进封面"><div class="trackin"><span class="tag">车载电音</span><h3>夜路推进</h3><p>夜路、高速、一个人开车时的推进感。节奏拉满，不抢方向盘的注意力。</p><audio controls preload="none" src="assets/car.mp3"></audio></div></article>
+<article class="track"><img src="assets/track-bgm.jpg" alt="三秒钩子封面"><div class="trackin"><span class="tag">短视频 BGM</span><h3>三秒钩子</h3><p>口播没背景音？前三秒先把人留住，后面稳稳托住你的声音。</p><audio controls preload="none" src="assets/bgm.mp3"></audio></div></article>
+</div></section>
+
+<section id="price" class="reveal">
+<div class="kicker">Pricing</div><h2>明码标价，先听再决定</h2>
+<p class="sub">免费副歌钩子先行，不喜欢不定制。价格与小红书私信报价一致，无隐藏收费。</p>
+<div class="prices">
+<article class="price"><h3>心动副歌</h3><div class="amt">¥99<small> / 首</small></div><p class="sub">先把最想说的那句唱出来</p><ul><li>30秒专属副歌</li><li>按你的三句话写词</li><li>高清音频文件交付</li><li>适合表白、生日惊喜</li></ul></article>
+<article class="price hot"><span class="hotflag">最多人选</span><h3>完整定制歌</h3><div class="amt">¥199<small> / 首</small></div><p class="sub">一首完整的歌，加歌词视频</p><ul><li>完整歌曲（主歌＋副歌）</li><li>竖屏歌词视频</li><li>高清音频文件交付</li><li>适合纪念日、道歉、告别</li></ul></article>
+<article class="price"><h3>典藏加急</h3><div class="amt">¥399<small> / 首</small></div><p class="sub">封面和竖屏MV一起配齐</p><ul><li>完整歌曲＋专属封面</li><li>竖屏 MV 视频</li><li>加急排期优先处理</li><li>适合重要日子送礼</li></ul></article>
+</div></section>
+
+<section id="video" class="split reveal">
+<img src="assets/cover-product.jpg" alt="产品图转短视频广告样品">
+<div><div class="kicker">For sellers</div><h2>一张产品图，<br>变成能卖货的短视频</h2>
+<p class="sub">产品标签锁定不变形，前三秒钩子文案、卖点镜头、行动号召和质检清单一次配齐。适合 TikTok、Shopify 和小店商家先测一条，再决定放量。</p>
+<div class="mini"><div><b>$35</b><span>测试版 · 先测一条</span></div><div><b>$75</b><span>成长版 · 常用选择</span></div><div><b>$145</b><span>放量版 · 多版本测试</span></div></div>
+<div class="btns"><a class="btn pri" href="https://www.fiverr.com/tom_gggggg/create-a-cinematic-ai-product-video-ad-for-your-brand" target="_blank" rel="noopener">在 Fiverr 查看服务 →</a></div>
+<p class="sub" style="margin-top:16px;font-size:13px">下单前可先私信，免费给前3秒钩子创意，觉得对路再下单。</p></div>
+</section>
+
+<section class="reveal">
+<div class="kicker">Skill packs</div><h2>也能直接买技能包，自己跑</h2>
+<p class="sub">把我们每天在用的方法打包成技能，在 Agensi 上架中。状态如实标注，审核中的不会写成已上架。</p>
+<div class="skills">
+<article class="skill"><div><span class="live">● 已上架</span><h3>关键帧锁产品广告</h3><p>产品图转15秒广告，锁标签不变形，含钩子文案、行动号召与质检清单。</p></div><div class="p">$9.99</div></article>
+<article class="skill"><div><span class="live">● 已上架</span><h3>定制歌副歌钩子</h3><p>三句话生成副歌钩子的方法包，含场景拆解与私信成交话术结构。</p></div><div class="p">$4.99</div></article>
+<article class="skill"><div><span class="review">● 审核中</span><h3>本地商家30秒宣传</h3><p>门店、餐饮、本地服务的一条宣传视频方法包，审核通过后上架。</p></div><div class="p">$6.99</div></article>
+<article class="skill"><div><span class="review">● 审核中</span><h3>爆款视频逆向拆解</h3><p>量硬数、拆镜头表、反推提示词、质检清单，照着复现结构不抄原作。</p></div><div class="p">$7.99</div></article>
+</div></section>
+
+<section class="reveal">
+<div class="kicker">How it works</div><h2>四步，拿到你的歌</h2>
+<div class="steps">
+<div class="step"><b>01</b><h3>发三句话</h3><p>写给谁、发生了什么、最想说哪一句。越具体，歌越像你们的故事。</p></div>
+<div class="step"><b>02</b><h3>免费听副歌</h3><p>先做一小段副歌钩子给你听，旋律和情绪对了，再继续完整版。</p></div>
+<div class="step"><b>03</b><h3>确认后制作</h3><p>按所选档位完成整首歌、歌词视频或封面 MV，交付前自检音质与画面。</p></div>
+<div class="step"><b>04</b><h3>收到并送出</h3><p>高清音频和视频文件直接发你，转发给对方，或发到你的主页。</p></div>
+</div></section>
+
+<section id="faq" class="reveal">
+<div class="kicker">FAQ</div><h2>下单前，你可能想问</h2>
+<details><summary>我五音不全，也不会写词，可以吗？</summary><p>可以。你只负责讲故事，我负责写词、旋律和演唱。你要做的只有三句话，和听完副歌说一句喜不喜欢。</p></details>
+<details><summary>免费副歌钩子真的免费吗？</summary><p>真的。先听一小段副歌，喜欢再按档位定制，不喜欢就到此为止，不收费、不纠缠。</p></details>
+<details><summary>歌里能写名字和具体回忆吗？</summary><p>能，而且越具体越好。名字、地点、那件小事，都可以写进歌词，这正是定制和模板歌的区别。</p></details>
+<details><summary>交付什么文件？能发朋友圈/小红书吗？</summary><p>高清音频文件，199档起含竖屏歌词视频，399档含封面和竖屏MV。可以发自己的社交主页，商用需求请提前说明。</p></details>
+<details><summary>怎么下单？</summary><p>小红书私信「副歌」，把上面生成的三句话发来即可。产品视频服务在 Fiverr 下单，技能包在 Agensi 购买。</p></details>
+</section>
+
+<div class="final reveal"><h2>今晚，就把那句话唱出来</h2>
+<p class="sub" style="margin:0 auto">先免费听副歌。喜欢，再让它变成一首完整的歌。</p>
+<div class="btns" style="justify-content:center"><a class="btn pri" href="#scenes">选场景，生成私信 →</a><a class="btn ghost" href="#listen">再听一遍样品</a></div></div>
+</main>
+<footer>阿堵 · 三句话一首歌 ｜ 定制歌 ¥99/199/399 · 产品视频 $35/$75/$145 · 技能包 Agensi 上架中<br>样品为原创功能曲，已在汽水音乐上架；价格与状态以各平台页面为准。演示站由 GitHub Pages 免费托管。</footer>
+<script>
+const eq=document.getElementById('eq');
+for(let i=0;i<28;i++){const b=document.createElement('i');b.style.animationDelay=(i*0.07)+'s';b.style.animationDuration=(0.7+((i*37)%10)/14)+'s';eq.appendChild(b)}
+const scenes=[
+["💌","表白","喜欢很久，一直没敢说出口","我想给喜欢的人写一首表白歌。副歌先免费听，对吗？我先把我们的故事用三句话发你。"],
+["🕊️","道歉","吵架冷战，想先低头","我想给重要的人写一首道歉歌。副歌先免费听，对吗？我先把发生的事用三句话发你。"],
+["🌙","告别","毕业、分手、异地、离开一座城","我想写一首告别歌，留住这段回忆。副歌先免费听，对吗？我先把故事用三句话发你。"],
+["🎂","生日","给家人、朋友、对象的惊喜","我想定制一首生日歌送人。副歌先免费听，对吗？我先把想说的话用三句话发你。"],
+["🌱","自我疗愈","写给低谷里的自己","我想给自己写一首疗愈歌。副歌先免费听，对吗？我先把最近的感受用三句话发你。"]];
+const box=document.getElementById('sceneBox'),brief=document.getElementById('briefText');
+scenes.forEach((s,i)=>{const b=document.createElement('button');b.className='scene'+(i==0?' on':'');
+b.innerHTML=`<span class="ic">${s[0]}</span><b>${s[1]}</b><span>${s[2]}</span>`;
+b.onclick=()=>{document.querySelectorAll('.scene').forEach(x=>x.classList.remove('on'));b.classList.add('on');brief.textContent='私信这样发：「'+s[3]+'」'};
+box.appendChild(b)});
+brief.textContent='私信这样发：「'+scenes[0][3]+'」';
+document.getElementById('copyBtn').onclick=async e=>{
+ const t=brief.textContent.replace(/^私信这样发：「|」$/g,'');
+ try{await navigator.clipboard.writeText(t);e.target.textContent='已复制 ✓'}catch(_){e.target.textContent='长按文字复制'}
+ setTimeout(()=>e.target.textContent='复制这段话',1800)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
